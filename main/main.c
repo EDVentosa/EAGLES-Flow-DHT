@@ -15,9 +15,9 @@
 
 #include "dht.h"
 
-#define DHT22_GPIO GPIO_NUM_26
+#define DHT22_GPIO GPIO_NUM_32
 
-#define FLOW_SENSOR_GPIO GPIO_NUM_27
+#define FLOW_SENSOR_GPIO GPIO_NUM_17
 #define FLOW_PULSES_PER_LITER 450.0f
 #define FLOW_HZ_PER_LPM 7.5f
 
